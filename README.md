@@ -125,3 +125,7 @@ So guys I finally built the project, sadly it cant show the exact position in x 
 Full working video:
 
 
+
+https://github.com/user-attachments/assets/fe7815b0-addf-45a7-b432-06788d5eafd6
+
+
