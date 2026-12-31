@@ -108,4 +108,20 @@ I mainly faced problems in the CAD part as it was my first time designing an  en
 # Built for half life
 
 
+# Build week
+
+So guys I finally built the project, sadly it cant show the exact position in x and y of a human but still it can show the distance, here are some looks:
+
+<img width="1920" height="1080" alt="WIN_20261231_12_26_43_Pro" src="https://github.com/user-attachments/assets/94d72062-5c16-432d-b051-dd0f88c153d2" />
+
+<img width="1920" height="1080" alt="WIN_20261231_12_26_34_Pro" src="https://github.com/user-attachments/assets/2857941b-c7d4-4c83-9bdf-2c9fe5dd9845" />
+
+<img width="1920" height="1080" alt="WIN_20261231_12_27_34_Pro" src="https://github.com/user-attachments/assets/68b44cfa-da31-4c00-b628-15b99d49d4d2" />
+
+<img width="1920" height="1080" alt="WIN_20261231_12_26_51_Pro" src="https://github.com/user-attachments/assets/26780095-0126-4b7d-b520-9e7fef39538f" />
+
+<img width="1920" height="1080" alt="WIN_20261231_12_28_25_Pro" src="https://github.com/user-attachments/assets/86117b78-abc9-48ee-8558-31e1ee820399" />
+
+Full working video:
+
 
